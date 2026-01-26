@@ -1,0 +1,6 @@
+
+def ft_harvest_total():
+    weight = int(input("Day 1 harvest: "))
+    weight += int(input("Day 2 harvest: "))
+    weight += int(input("Day 3 harvest: "))
+    print("Total harvest:", weight)
